@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>TechPulse | Technology & Innovation</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+
+    <body>
+        <header>
+            <h1 style="padding: 20px; margin: 30px; border: 2px solid black;">Welcome to TechPulse</h1>
+            <nav style="background-color: #1e293b; color: white; padding: 15px;">
+                <ul>
+                    <li><a href="#" style="color: white; text-decoration: none;">Home</a></li>
+                    <li><a href="#" style="color: white; text-decoration: none;">Technology</a></li>
+                    <li><a href="#" style="color: white; text-decoration: none;">AI</a></li>
+                    <li><a href="#" style="color: white; text-decoration: none;">Programming</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <h2 style="color: #222222; text-align: center; font-size: 32px; border: 2px solid blue; padding: 15px;">Explore the Future of Technology</h2>
+            <p style="color: #555555; text-align: center; font-size: 18px;">Welcome to TechPulse, your gateway to the latest in technology, artificial intelligence and innovation!</p>
+            <p style="color: darkblue; text-align: center; font-size: 18px;">Stay updated with the newest trends and breakthroughs in the tech world.</p>
+            <button id="colorbutton">Change Background</button>
+            <img src="Images/tech-image.png" alt="Futuristic technology and digital innovation" width="600"
+                 style="border-radius: 12px; display: block; margin: 20px auto;">
+            <section>
+                <div class="topic-card ai">
+                    <h3 style="margin-top: 0">Artificial Intelligence</h3>
+                    <p>Explore the latest advancements in AI and machine learning.</p>
+                </div>
+            </section>
+            <section>
+                <div class="topic-card web">
+                    <h3 style="margin-top: 0">Web Development</h3>
+                    <p>Discover the latest techniques and frameworks in web development.</p>
+                </div>
+            </section>
+            <section>
+                <div class="topic-card security">
+                    <h3 style="margin-top: 0">Cybersecurity</h3>
+                    <p>Learn about the latest security measures and best practices.</p>
+                </div>
+            </section>
+            <section id="latest-news">
+                <h2>Latest Technology Updates</h2>
+                <div id="news-container">
+                    <p>Loading latest news...</p>
+                </div>
+            </section>
+            <div class="about-contact-container">
+                <!-- Left side - About section -->
+                <section id="about">
+                    <h2>About TechPulse</h2>
+                    <p>TechPulse is your go-to source for the latest in technology, 
+                        AI, and programming. We bring you the most recent updates, 
+                        trends, and insights from the tech world.</p>
+               </section>
+               
+                <!-- Right side - Contact section -->
+               <section id="contact">
+                    <h2>Contact Us</h2> 
+                    <p>Have a question or feedback? We'd love to hear from you!</p>
+
+                  <form id="contactForm">
+                      <label for="fullName">Full Name</label>
+                      <input type="text" id="fullName" name="fullName" placeholder="Your full name" required>
+
+                      <label for="email">Email</label>
+                      <input type="email" id="email" name="email" placeholder="Your email" required>
+
+                      <label for="subject">Subject</label>
+                      <input type="text" id="subject" name="subject" placeholder="Subject of your message" required>
+
+                      <label for="message">Message</label>
+                      <textarea id="message" name="message" placeholder="Your message here..." minlength="20" maxlength="500" required></textarea>
+
+                      <small id="charcount">0/500 characters</small>
+
+                      <button type="submit">Send Message</button>
+                  </form>
+              </section>
+            </div>
+
+            <!-- NewsLetter Subscription Section-->
+             <section id="newsletter">
+                <h2>Stay Ahead with TechPulse</h2>
+                <p>Stay updated with the latest tech news and insights. Subscribe to our newsletter!</p>
+                <form id="newsletterForm">
+                    <div class="newsletterfield">
+                        <label for="subscriberName">Full Name</label>
+                        <input type="text" id="subscriberName" name="subscriberName" placeholder="Your full name" required>
+                    </div>
+
+                    <div class="newsletterfield">
+                        <label for="subscriberEmail">Email</label>
+                        <input type="email" id="subscriberEmail" name="subscriberEmail" placeholder="Your email" required>
+                    </div>
+                    
+                    <button type="submit">Subscribe</button>
+                </form>
+            </section>
+        </main>
+        <script src="script.js"></script>
+    </body>
+</html>
